@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Number System Converter</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <h1>Number System Converter</h1>
+    <div class="converter">
+      <div class="header">
+        <h2>Number Base Converter</h2>
+        <button id="toggle-mode" class="toggle-btn">🌙 Dark Mode</button>
+      </div>
+
+      <input type="text" id="input" placeholder="Enter a number" autofocus>
+
+      <div class="select-group">
+        <div>
+          <label for="from-base">From</label>
+          <select id="from-base">
+            <option value="10">Decimal (base 10)</option>
+            <option value="2">Binary (base 2)</option>
+            <option value="8">Octal (base 8)</option>
+            <option value="16">Hexadecimal (base 16)</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="to-base">To</label>
+          <select id="to-base">
+            <option value="2">Binary (base 2)</option>
+            <option value="10">Decimal (base 10)</option>
+            <option value="8">Octal (base 8)</option>
+            <option value="16">Hexadecimal (base 16)</option>
+          </select>
+        </div>
+      </div>
+
+      <button id="convert-btn" class="convert-btn">Convert</button>
+
+      <div id="output" class="output">
+        <p class="placeholder">—</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
